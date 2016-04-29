@@ -1,6 +1,6 @@
 ## You probably already know a bit about our application. Now you can learn about the four talented individuals behind the scenes!
 
-### Campbell (Project Head and Scrum Master)
+### Campbell (Scrum Master)
 
 ### Camran (Leader of Backend Designer)
 
