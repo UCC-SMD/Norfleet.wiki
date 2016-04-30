@@ -1,4 +1,4 @@
-# Here's a list of any notable resources we've used in the development of our project.
+# Here's a list of any notable resources we've used in Norfleet's development.
  
 ### Backend
 
