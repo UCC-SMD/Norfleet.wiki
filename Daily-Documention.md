@@ -1,4 +1,4 @@
-<h4>Behold! A summary of every development made by our group! Updated every other day!</h4>
+#Behold! A summary of every development made by our group! Updated every other day!
 
 ***Day One: May 3rd, 2016***
 <h6>Objectives:</h6>
