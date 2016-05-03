@@ -6,5 +6,6 @@
   - Secure login/logout
   - Ability "tweet" with hashtags
   - Ability to search for users, hashtags and tweets
+  - Errors for incorrect usernames/passwords
 - Start on an HTML page with some fancy CSS and Bootstrap (John/Campbell)
 - Keep updating the GitHub (John/Campbell)
