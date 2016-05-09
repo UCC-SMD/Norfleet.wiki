@@ -22,3 +22,14 @@ While John was away today, Charlie, Camran and I were pleasantly surprised to fi
 
 <h6>Accomplishments</h6>
 Today we all got GitHub desktop set up on our computers so that we could work on the project more efficiently without going into our browsers. Camran got the error notification on the login page working, John got working on a sidebar for our website, Charlie worked on our homepage and incorporated his SQL search function from last class into the home page, I am still here, typing away at our GitHub and leading the standup meetings... but alas, tis the life of a Scrum Master. But in all seriousness we were really productive today and Camran especially learned a lot about session variables (cool).
+
+***Day Three: May 9th, 2016***
+<h6> Objectives:</h6>
+- Create a hashtags, trending page and mentions
+- Implement some of the PHP code into the website
+- Working on hashtags
+- Getting registration secure and logical
+
+<h6> Accomplishments </h6>
+Happy Monday (not really though). John did some awesome work over the weekend getting the HTML, CSS and Bootstrap organized for our webpage. He did this by combining a few different bootstrap templates and it looks awesome. Camran worked on registration again today and succeeded in fixing the registration and got the error messages working. John got the dashboard of the front-end working, all that needs to be done now is a hashtag page. Charlie kept working on some PHPmyAdmin stuff that will be implemented into the front-end at a later time. I am starting on the burndown chart and am hoping to have it complete by the end of the week.
+
