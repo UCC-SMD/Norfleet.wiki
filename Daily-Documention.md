@@ -33,3 +33,9 @@ Today we all got GitHub desktop set up on our computers so that we could work on
 <h6> Accomplishments </h6>
 Happy Monday (not really though). John did some awesome work over the weekend getting the HTML, CSS and Bootstrap organized for our webpage. He did this by combining a few different bootstrap templates and it looks awesome. Camran worked on registration again today and succeeded in fixing the registration and got the error messages working. John got the dashboard of the front-end working, all that needs to be done now is a hashtag page. Charlie kept working on some PHPmyAdmin stuff that will be implemented into the front-end at a later time. I am starting on the burndown chart and am hoping to have it complete by the end of the week.
 
+***Day Four: May 11th, 2016***
+<h6> Objectives:</h6>
+- Clean up the GitHub
+
+<h6> Accomplishments </h6>
+Because this class was a 45 minute period, we spend the majority of our time today cleaning up the GitHub, along with making sure that all of our variables are properly named and descriptive. Camran also worked on password retrieval today. In other news, there has been an interesting development in our GitHub. We had a wild developer come and contribute on our code. He helped solve a problem with out icons and text. So thanks random dude.
