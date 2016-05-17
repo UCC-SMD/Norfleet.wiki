@@ -53,3 +53,4 @@ Because this class was a 45 minute period, we spent the majority of our time tod
 - Get design for business cards done
 
 <h6> Accomplishments </h6>
+A minor panic ensued as there was a critical error with the website. After extensive rollbacks, headscratching and debugging, the culprit of a small section of php code was found. After the crisis had been solved, we all got back to working on our tasks. John continued to work on posts, Camran worked on password retrieval, Charlie worked on keeping the Github clean and I got an error page done.   
