@@ -38,4 +38,4 @@ Happy Monday (not really though). John did some awesome work over the weekend ge
 - Clean up the GitHub
 
 <h6> Accomplishments </h6>
-Because this class was a 45 minute period, we spend the majority of our time today cleaning up the GitHub, along with making sure that all of our variables are properly named and descriptive. Camran also worked on password retrieval today. In other news, there has been an interesting development in our GitHub. We had a wild developer come and contribute on our code. He helped solve a problem with out icons and text. So thanks random dude.
+Because this class was a 45 minute period, we spent the majority of our time today cleaning up the GitHub, along with making sure that all of our variables are properly named and descriptive. Camran also worked on password retrieval today. In other news, there has been an interesting development in our GitHub. We had a wild developer come and contribute on our code. He helped solve a problem with out icons and text. So thanks random dude.
