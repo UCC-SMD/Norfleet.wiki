@@ -3,7 +3,7 @@
 ### Campbell (Scrum Master)
 - Chrome, Sublime Text 3
 
-### Camran (Leader of Backend Designer)
+### Camran (Leader of Backend Design)
 - Chrome, Sublime Text 3, GitHub Desktop
 
 ### Charlie (Leader of Testing and General Development)
