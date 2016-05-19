@@ -14,7 +14,8 @@
 ### Charlie (Leader of Testing and General Development)
   Charlie is in charge of anything not listed elsewhere. He is also the head of put specialized "spelling errors correction
   unit".
-- Chrome, Brackets, GitHub Desktop
+- Charlie uses Chrome to preview the website, MAMP to emulate a PHP server locally, Brackets to edit his text and 
+  GitHub Desktop to push and sync the latest code.
 
 ### John (Leader of Graphic and Web Design)
    John is in charge of all the front-end you see on the website. Having constructed his own custom template (from 
